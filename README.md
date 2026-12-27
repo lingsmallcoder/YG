@@ -68,12 +68,12 @@ curl -fsSL "https://ghproxy.net/https://raw.githubusercontent.com/lingsmallcoder
 
 ---
 
-[![license](https://img.shields.io/github/license/lingsmallcoder/YG)](LICENSE)
-[![host](https://img.shields.io/badge/DSH-0.2.2--rc.1%20~%200.3.0--rc.4-4B8BBE)](#兼容范围)
-[![patches](https://img.shields.io/badge/engine%20patches-82-important)](#四层结构)
-[![deps](https://img.shields.io/badge/dependencies-0-blueviolet)](#四层结构)
-[![QQ群](https://img.shields.io/badge/QQ%E7%BE%A4-729948585-4B8BBE?labelColor=4B8BBE)](#交流群)
-[![stars](https://img.shields.io/github/stars/lingsmallcoder/YG?style=social)](https://github.com/lingsmallcoder/YG/stargazers)
+[![license](https://img.shields.io/github/license/lingsmallcoder/YG?style=flat-square&labelColor=2B3245&color=4B67B4)](LICENSE)
+[![host](https://img.shields.io/badge/DSH-0.2.2--rc.1%20~%200.3.0--rc.4-4B67B4?style=flat-square&labelColor=2B3245)](#兼容范围)
+[![patches](https://img.shields.io/badge/engine%20patches-82-4B67B4?style=flat-square&labelColor=2B3245)](#四层结构)
+[![deps](https://img.shields.io/badge/dependencies-0-4B67B4?style=flat-square&labelColor=2B3245)](#四层结构)
+[![QQ group 729948585](https://img.shields.io/badge/QQ%20group-729948585-4B67B4?style=flat-square&labelColor=2B3245)](#交流群)
+[![stars](https://img.shields.io/github/stars/lingsmallcoder/YG?style=flat-square&labelColor=2B3245&color=4B67B4)](https://github.com/lingsmallcoder/YG/stargazers)
 
 ---
 
