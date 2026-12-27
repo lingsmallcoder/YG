@@ -72,6 +72,7 @@ curl -fsSL "https://ghproxy.net/https://raw.githubusercontent.com/lingsmallcoder
 [![host](https://img.shields.io/badge/DSH-0.2.2--rc.1%20~%200.3.0--rc.4-4B8BBE)](#兼容范围)
 [![patches](https://img.shields.io/badge/engine%20patches-82-important)](#四层结构)
 [![deps](https://img.shields.io/badge/dependencies-0-blueviolet)](#四层结构)
+[![QQ群](https://img.shields.io/badge/QQ%E7%BE%A4-729948585-4B8BBE?labelColor=4B8BBE)](#交流群)
 [![stars](https://img.shields.io/github/stars/lingsmallcoder/YG?style=social)](https://github.com/lingsmallcoder/YG/stargazers)
 
 ---
@@ -251,7 +252,7 @@ cd ~/.dsh/dsh-go/plugins/dsh-go-*/ && node lib/engine.js selfcheck
 
 ## 交流群
 
-**DSHGO 交流群** · 群号 `903327163`
+**DSHGO 交流群** · 群号 `729948585`
 
 手机上的本地 AI 执行引擎，主要聊：引擎配置工具箱、插件与原生面板、手机操控自动化、常见报错排查、版本更新。
 
